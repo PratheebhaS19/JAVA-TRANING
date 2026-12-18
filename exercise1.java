@@ -1,7 +1,20 @@
-package Day5;
+package Day9;
+
 public class exercise1 {
-    public static void main(String[] args){
-        String[] marks = {"Rasswanth","pratheebha","sabari","yakesh"};
-        System.out.println(marks[1]);
+        static int add(int a,int b){
+            return a+b;
+        }
+        static int add(int a,int b,int c){
+            return a+b+c;
+        }
+        static double add(double a,double b){
+            return a+b;
+        }
+        public static void main(String[] args){
+            System.out.println(add(10,20));
+            System.out.println(add(10,20,30));
+            System.out.println(add(10.5,20.5));
+        }
     }
-}
+
+    
